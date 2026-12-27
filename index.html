@@ -53,6 +53,7 @@
   <label><input type="checkbox"> I tried this</label>
   </details>
   <button onclick="this.textContent = 'Great job, Govind!'">Tap me</button>
+  <button onclick="boxes.forEach(b => b.checked = false); update()">Start over</button>
   <p>Made by Govind. More lessons coming soon!</p>
 </main>
 <script>
