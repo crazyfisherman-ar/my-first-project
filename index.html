@@ -24,8 +24,8 @@ button { background:var(--accent); color:#101a2b; border:0; border-radius:8px; p
 <main>
   <h1>Govind’s Learning Path</h1>
   <p>I’m learning programming and GitHub. Tap a lesson, try it, then mark it done.</p>
-  <progress id="bar" max="4" value="0"></progress>
-  <p id="count">0 of 4 lessons done</p>
+  <progress id="bar" max="5" value="0"></progress>
+  <p id="count">0 of 5 lessons done</p>
 
   <details open>
     <summary>1. HTML: build the page</summary>
@@ -53,6 +53,12 @@ button { background:var(--accent); color:#101a2b; border:0; border-radius:8px; p
   <pre>&lt;button onclick="this.textContent = 'Hi!'"&gt;Tap me&lt;/button&gt;</pre>
   <label><input type="checkbox"> I tried this</label>
   </details>
+  <details>
+  <summary>5. JavaScript: make it do things</summary>
+  <p>I'm going to be a happy person.</p>
+  <pre>&lt;button onclick="this.textContent = 'Hi!'"&gt;Tap me&lt;/button&gt;</pre>
+  <label><input type="checkbox"> I tried this</label>
+</details>
   <button onclick="this.textContent = 'Great job, Govind!'">Tap me</button>
   <button onclick="boxes.forEach(b => b.checked = false); update()">Start over</button>
   <p>Made by Govind. More lessons coming soon!</p>
