@@ -23,8 +23,8 @@
 <main>
   <h1>Govind’s Learning Path</h1>
   <p>I’m learning programming and GitHub. Tap a lesson, try it, then mark it done.</p>
-  <progress id="bar" max="3" value="0"></progress>
-  <p id="count">0 of 3 lessons done</p>
+  <progress id="bar" max="4" value="0"></progress>
+  <p id="count">0 of 4 lessons done</p>
 
   <details open>
     <summary>1. HTML: build the page</summary>
@@ -45,6 +45,12 @@
     <summary>3. GitHub: save your work</summary>
     <p>Edit a file, tap “Commit changes”, and write what you changed.</p>
     <label><input type="checkbox"> I tried this</label>
+  </details>
+  <details>
+  <summary>4. JavaScript: make it do things</summary>
+  <p>JavaScript runs actions, such as what happens on a tap.</p>
+  <pre>&lt;button onclick="this.textContent = 'Hi!'"&gt;Tap me&lt;/button&gt;</pre>
+  <label><input type="checkbox"> I tried this</label>
   </details>
   <button onclick="this.textContent = 'Great job, Govind!'">Tap me</button>
   <p>Made by Govind. More lessons coming soon!</p>
