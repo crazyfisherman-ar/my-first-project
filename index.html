@@ -72,7 +72,7 @@ p { color:#dbe4fa; }
   function update() {
     const n = boxes.filter(b => b.checked).length;
     document.getElementById('bar').value = n;
-    document.getElementById('count').textContent = n + ' of ' + boxes.length + ' lessons done';
+    document.getElementById('count').textContent = n + ' of ' + boxes.length + ' lessons done';if (n === boxes.length) document.getElementById('count').textContent = '🎉 All lessons done! You are a star!';
     try { localStorage.setItem('done', JSON.stringify(boxes.map(b => b.checked))); } catch (e) {}
   }
   boxes.forEach((b, i) => { b.checked = !!saved[i]; b.onchange = update; });
