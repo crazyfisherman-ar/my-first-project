@@ -62,6 +62,16 @@ button { background:rgba(255,255,255,0.12); color:#ffffff; border:1px solid rgba
   <p>I'm going to be a happy person.</p>
   <label><input type="checkbox"> I tried this</label>
 </details>
+  <h2>Quick quiz: what does CSS do?</h2>
+<button onclick="check('wrong')">Stores files</button>
+<button onclick="check('right')">Styles the page</button>
+<p id="result"></p>
+<script>
+  function check(answer) {
+    if (answer === 'right') result.textContent = '✅ Correct!';
+    else result.textContent = '❌ Try again!';
+  }
+</script>
   <button onclick="this.textContent = 'Great job, Govind!'">Tap me</button>
   <button onclick="boxes.forEach(b => b.checked = false); update()">Start over</button>
   <p>Made by Govind. More lessons coming soon!</p>
