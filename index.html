@@ -95,12 +95,12 @@ button { background:rgba(255,255,255,0.12); color:#ffffff; border:1px solid rgba
   <button onclick="answer(false)">&lt;p&gt;</button>
   <button onclick="answer(true)">&lt;h1&gt;</button>
   <button onclick="answer(false)">&lt;h6&gt;</button>
-  <p id="result"></p>
+  <p id="result1"></p>
 </section>
 
 <script>
 function answer(correct) {
-  document.getElementById("result").textContent =
+  document.getElementById("result1").textContent =
     correct ? "✅ Correct!" : "❌ Try again";
 }
 </script>
