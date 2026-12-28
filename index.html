@@ -104,5 +104,20 @@ function answer(correct) {
     correct ? "✅ Correct!" : "❌ Try again";
 }
 </script>
+<section style="margin:20px;padding:20px;border-radius:16px;background:rgba(255,255,255,0.08);color:#fff">
+  <h2>Quiz 2</h2>
+  <p>What is the use of JavaScript?</p>
+  <button onclick="answer2(false)">To write the page's text</button>
+  <button onclick="answer2(true)">To make the page interactive</button>
+  <button onclick="answer2(false)">To store photos</button>
+  <p id="result2"></p>
+</section>
+
+<script>
+function answer2(correct) {
+  document.getElementById("result2").textContent =
+    correct ? "✅ Correct!" : "❌ Try again";
+}
+</script>
 </body>
 </html>
