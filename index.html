@@ -119,5 +119,24 @@ function answer2(correct) {
     correct ? "✅ Correct!" : "❌ Try again";
 }
 </script>
+<section style="margin:20px;text-align:center">
+  <h2>Catch the Star</h2>
+  <p>Score: <span id="starScore">0</span></p>
+  <div style="height:200px">
+    <button id="star" onclick="catchStar()">⭐</button>
+  </div>
+</section>
+
+<script>
+let points = 0;
+function catchStar() {
+  points = points + 1;
+  document.getElementById("starScore").textContent = points;
+  const star = document.getElementById("star");
+  star.style.position = "relative";
+  star.style.top = Math.random() * 120 + "px";
+  star.style.left = (Math.random() * 200 - 100) + "px";
+}
+</script>
 </body>
 </html>
