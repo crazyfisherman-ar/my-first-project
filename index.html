@@ -89,5 +89,20 @@ button { background:rgba(255,255,255,0.12); color:#ffffff; border:1px solid rgba
   boxes.forEach((b, i) => { b.checked = !!saved[i]; b.onchange = update; });
   update();
 </script>
+<section style="margin:20px;padding:20px;border-radius:16px;background:rgba(255,255,255,0.08);color:#fff">
+  <h2>Quick Quiz</h2>
+  <p>Which tag makes the biggest heading?</p>
+  <button onclick="answer(false)">&lt;p&gt;</button>
+  <button onclick="answer(true)">&lt;h1&gt;</button>
+  <button onclick="answer(false)">&lt;h6&gt;</button>
+  <p id="result"></p>
+</section>
+
+<script>
+function answer(correct) {
+  document.getElementById("result").textContent =
+    correct ? "✅ Correct!" : "❌ Try again";
+}
+</script>
 </body>
 </html>
