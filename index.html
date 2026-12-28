@@ -140,11 +140,34 @@ function snowflake() {
 </script>
 <style>
 #snowflake {
-  animation: spin 0.2s linear infinite;
+  animation: spin 1s linear infinite;
 }
 @keyframes spin {
   to { rotate: 360deg; }
 }
 </style>
+<style>
+.flake {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  animation: fall 6s linear forwards;
+}
+@keyframes fall {
+  to { top: 100vh; }
+}
+</style>
+
+<script>
+function makeSnow() {
+  const flake = document.createElement("div");
+  flake.className = "flake";
+  flake.textContent = "❄️";
+  flake.style.left = Math.random() * 95 + "vw";
+  document.body.appendChild(flake);
+  setTimeout(() => flake.remove(), 6000);
+}
+setInterval(makeSnow, 300);
+</script>
 </body>
 </html>
