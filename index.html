@@ -123,16 +123,16 @@ function answer2(correct) {
   <h2>Catch the Star</h2>
   <p>Score: <span id="starScore">0</span></p>
   <div style="height:200px">
-    <button id="star" onclick="catchStar()">⭐</button>
+    <button id="snowflake" onclick="snowflake()">❄️</button>
   </div>
 </section>
 
 <script>
 let points = 0;
-function catchStar() {
-  points = points + 1;
-  document.getElementById("starScore").textContent = points;
-  const star = document.getElementById("star");
+function snowflake() {
+  points = points + 5;
+  document.getElementById("snowflakeScore").textContent = points;
+  const star = document.getElementById("snowflake");
   star.style.position = "relative";
   star.style.top = Math.random() * 120 + "px";
   star.style.left = (Math.random() * 200 - 100) + "px";
