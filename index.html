@@ -138,5 +138,13 @@ function snowflake() {
   star.style.left = (Math.random() * 200 - 100) + "px";
 }
 </script>
+<style>
+#snowflake {
+  animation: spin 2s linear infinite;
+}
+@keyframes spin {
+  to { rotate: 360deg; }
+}
+</style>
 </body>
 </html>
